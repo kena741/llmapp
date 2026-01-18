@@ -6,7 +6,7 @@ export default function Home() {
     const [idea, setIdea] = useState<string>('…loading');
 
     useEffect(() => {
-        fetch('/api')
+        fetch('https://llmapi-theta.vercel.app/api')
             .then(res => res.text())
             .then(setIdea)
             .catch(err => setIdea('Error: ' + err.message));
